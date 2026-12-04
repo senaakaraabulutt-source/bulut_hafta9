@@ -1,10 +1,8 @@
 name: Gece Veritabani Yedekleme ve Geri Yukleme Testi
 
 on:
-  # Her gece saat 03:00'te (UTC) otomatik çalışır (Bu tasarımın RPO hedefi: 24 saat)
   schedule:
     - cron: '0 3 * * *'
-  # İstediğimiz an elimizle "Run workflow" butonuna basıp test edebilmek için:
   workflow_dispatch:
 
 jobs:
